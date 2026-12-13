@@ -20,7 +20,7 @@
 
 - **פרופיל עסק בגוגל:** מאומת. מנוהל מהכרום של מאור, חשבון `authuser=5`. אין בו ביקורות. מקושרים אליו פייסבוק (Byshoval) ואינסטגרם (`shoval_pilates`)
 - **מטא:** תיק עסקי "Pilates by shoval - The studio" (2138868269640775), חשבון מודעות 3030619683883498, דף Byshoval. הפרטים בזיכרון `shoval-meta-ads-setup`
-- **דף נחיתה:** https://stalwart-empanada-5600f0.netlify.app/ (הריפו `~/Documents/GitHub/shoval-landing`). שאלון לשיעור ניסיון ששולח לטופס Netlify בשם `trial-lead`
+- **אתר:** https://shoval-pilates.com (עודכן 13.12.2026). הכתובת הקודמת הייתה https://stalwart-empanada-5600f0.netlify.app/ ובכל מקום שמפנה לאתר צריך להחליף לכתובת החדשה. הריפו `~/Documents/GitHub/shoval-landing`. שאלון לשיעור ניסיון ששולח לטופס Netlify בשם `trial-lead` (עוד לא נבדק שהטופס עובד גם בדומיין החדש)
 - **הריפו הזה:** אפליקציית Next.js עם Supabase (`src/`, `supabase/`), CRM שעוד לא ברור אם משתמשים בו. בנוסף התיקיות `gbp/`, `reports/` ו־`research_notes/`
 
 ## כללים שאסור לעבור
